@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Meridian: institutional investment management platform"
+authors:
+  - family-names: Farajov
+    given-names: Elmar
+version: 1.9.0
+license: MIT
+repository-code: "https://github.com/elmarfarajov/meridian-investment-platform"
